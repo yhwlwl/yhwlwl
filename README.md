@@ -50,18 +50,18 @@ I build tools for learning, campus services, full-stack systems, data-driven pro
 
 ### Score Tracker
 
-面向长期考试记录的成绩轨迹与分析系统。除了目标分 / 实际分，还记录原始分、赋分 / 最终分、年级 / 班级 / 市区排名、位比、参考人数、科目组合与长期目标，并通过趋势图、雷达、排名分析和深度分析 Beta 去理解长期变化。
+面向高中生的长期成绩轨迹与学情分析系统。从考前目标、考后成绩记录，到趋势与排名分析、AI 学情问答、题型复盘、目标校准和报告导出，形成完整的学习数据闭环。
 
-项目已经从个人原型进入真实使用阶段。**截至 2026-09-26，生产 Supabase 中已有 11,500+ 个普通用户账号记录、12,400+ 场考试、86,100+ 条单科成绩记录；当前行为分析口径累计 17,100+ Visitor、35,400+ Session 和 359,400+ 产品事件。**
+项目已进入真实使用与持续迭代阶段。**截至 2026-12-26 22:54（北京时间），阿里云生产环境已有 10,554 个普通用户账号、22,753 场考试、154,949 条单科成绩记录；6,395 位用户录入过实考成绩。** 行为分析累计记录 26,226 个去重访客标识、71,076 次会话与 1,332,274 条产品事件（访客标识不等于自然人）。此外，累计授予徽章 25,812 次，成功学情问答 257 次、图片识别 669 次。
 
 [![Score Tracker](images/IMG_4295.jpeg)](https://github.com/yhwlwl/score-tracker)
 
-- 仓库：[github.com/yhwlwl/score-tracker](https://github.com/yhwlwl/score-tracker)
+- 仓库：[github.com/yhwlwl/score-tracker](https://github.com/yhwlwl/score-tracker)（[最新界面展示与完整数据](https://github.com/yhwlwl/score-tracker#产品实景)）
 - 在线使用：[score.yhwlwl.xyz](https://score.yhwlwl.xyz)
-- 当前版本：v6.0
-- 核心能力：目标 / 实际成绩、原始分 / 赋分、排名与位比、科目组合、长期目标、统计分析、数据导出、反馈闭环
-- 深度分析 Beta：下场名次预测与 95% 区间、趋势 / 变点检验、异常提醒、分布与状态分析
-- 技术栈：HTML、CSS、Vanilla JavaScript、Supabase Postgres / Edge Functions / Storage、Vercel
+- 核心能力：文字／图片快速录入、题型和逐题得分、目标／实际成绩、排名与位比、科目组合、长期目标、考试反思
+- 智能分析：深度统计、成绩含金量换算、相似轨迹、预测区间、AI 学情问答与个性化建议
+- 产品生态：成长分与徽章、通知与反馈、模板共创、新版 PDF 下载、成绩分享海报
+- 技术栈：HTML、CSS、Vanilla JavaScript、PWA、PostgreSQL、业务 API、阿里云
 
 ### Study Planner
 
